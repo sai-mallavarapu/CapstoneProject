@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-08T15:29:54 IST" name="NopCommerceSuite" finished-at="2025-09-08T15:30:32 IST" duration-ms="38375">
+    <groups>
+    </groups>
+    <test started-at="2025-09-08T15:29:54 IST" name="Category and Checkout Test" finished-at="2025-09-08T15:30:32 IST" duration-ms="38375">
+      <class name="test.RegistrationAndLogin">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:test.RegistrationAndLogin@20b12f8a]" started-at="2025-09-08T15:29:54 IST" name="setup" finished-at="2025-09-08T15:30:07 IST" duration-ms="13790" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://demo.nopcommerce.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testRegistration(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:test.RegistrationAndLogin@20b12f8a]" started-at="2025-09-08T15:30:10 IST" name="testRegistration" data-provider="registrationData" finished-at="2025-09-08T15:30:27 IST" duration-ms="16455" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[John]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Doe]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[john141551@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[AcmeCorp]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Male]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Yes]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Pass@123]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Pass@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegistration -->
+        <test-method signature="testLogin(java.lang.String,java.lang.String)[pri:2, instance:test.RegistrationAndLogin@20b12f8a]" started-at="2025-09-08T15:30:27 IST" name="testLogin" data-provider="loginData" finished-at="2025-09-08T15:30:31 IST" duration-ms="4374" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john12464@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Pass@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.RegistrationAndLogin@20b12f8a]" started-at="2025-09-08T15:30:31 IST" name="tearDown" finished-at="2025-09-08T15:30:32 IST" duration-ms="764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.RegistrationAndLogin -->
+    </test> <!-- Category and Checkout Test -->
+  </suite> <!-- NopCommerceSuite -->
+</testng-results>

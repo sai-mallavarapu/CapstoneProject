@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="NopCommerceSuite" parallel="false">
+    <parameter name="baseUrl" value="https://demo.nopcommerce.com" />
+
+    <test name="Category and Checkout Test">
+        <classes>
+           <class name="test.RegistrationAndLogin"></class>
+                 <class name="test.CategoryTestsAndCheckOut"></class>
+                 <class name="test.WishlistToCartTest"></class> 
+
+         
+        </classes>
+    </test>
+</suite>
